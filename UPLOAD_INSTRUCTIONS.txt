@@ -1,0 +1,26 @@
+GitHub Pages 업로드 구조
+
+반드시 아래 구조를 유지해 업로드하세요.
+
+index.html
+.nojekyll
+css/
+  style.css
+js/
+  main.js
+data/
+  lifeTimeline.js
+  mapArchiveData.js
+  placeComparisonData.js
+  relationNetworkData.js
+  wordFrequencyData.js
+images/
+  ...사진 파일...
+  archive/
+  comparison/
+
+중요:
+- css, js, data, images 폴더 안의 파일을 저장소 최상위로 꺼내면 안 됩니다.
+- GitHub의 Add file → Upload files 화면에
+  index.html, .nojekyll, css 폴더, js 폴더, data 폴더, images 폴더를 함께 드래그하세요.
+- ZIP 파일 자체를 GitHub에 올리지 말고, 먼저 컴퓨터에서 압축을 푼 뒤 올리세요.
